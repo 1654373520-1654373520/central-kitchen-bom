@@ -68,6 +68,18 @@ try {
   assert(await page.getByRole('link', { name: /配方核对清单/ }).isVisible(), 'review checklist link visible');
   await page.screenshot({ path: path.join(SHOTS, '11-data-desktop.png'), fullPage: true });
 
+  const backupPath = path.join(ROOT, 'test-output', 'backup.json');
+  if (fs.existsSync(backupPath)) {
+    log('Import full backup JSON and restore records');
+    await page.locator('input[type="file"]').setInputFiles(backupPath);
+    await page.locator('.modal').waitFor({ state: 'visible' });
+    await page.getByRole('button', { name: '替换本机' }).click();
+    await page.waitForTimeout(500);
+    await page.locator('.main-nav .nav-item').filter({ hasText: '车间录入' }).click();
+    await page.waitForTimeout(300);
+    assert(await page.locator('.record-row').count() === 2, 'backup restore brings back 2 records');
+  }
+
   assert(errors.length === 0, `browser console errors: ${errors.join(' | ')}`);
   console.log('\n[RESULT] ADMIN E2E PASSED');
   console.log(JSON.stringify({ errors }, null, 2));
