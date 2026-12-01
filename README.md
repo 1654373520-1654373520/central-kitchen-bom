@@ -14,6 +14,20 @@
 
 > 线上版本已通过 Chrome 无头浏览器实测：加载 22 个酱料、录入、统计、生成分享链接、在新浏览器上下文打开、下载 Excel，均通过。
 
+## 界面预览
+
+### 车间录入端
+
+![车间录入端](screenshots/01-entry-desktop.png)
+
+### 办公室统计端
+
+![办公室统计端](screenshots/03-stats-desktop.png)
+
+### 手机端
+
+<img src="screenshots/07-stats-mobile.png" alt="手机统计端" width="360" />
+
 ## 已实现功能
 
 ### 车间录入端
@@ -263,7 +277,7 @@ node scripts/e2e-admin.mjs
 - 主流程 E2E：酱料 + 腌制录入、刷新持久化、700g 盐合并、分享链接跨浏览器上下文、Excel 四张必需工作表、修改/删除同步、修改配方不影响历史、URL 超长 JSON 回退、JSON 导入、平板 800px 导航，全部通过。
 - 配方管理 E2E：新增酱料、设置批次产量、编辑升版、删除、数据页导出控件，全部通过。
 - GitHub Pages 子路径 `/central-kitchen-bom/` 加载与分享链接测试通过。
-- **线上 GitHub Pages 实测**：添加记录 → 统计 300g 盐 → 生成 2,048 字符分享链接 → 在全新浏览器上下文打开 → 下载 Excel 5 个工作表，全部通过，浏览器 console error 为 0。
+- **线上 GitHub Pages 实测**：添加记录 → 统计 300g 盐 → 生成 2,042 字符分享链接 → 在全新浏览器上下文打开 → 下载 Excel 5 个工作表，全部通过，浏览器 console error 为 0。
 
 ## 部署到 GitHub Pages
 
