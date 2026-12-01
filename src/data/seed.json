@@ -1,0 +1,5874 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-01T10:40:00+08:00",
+  "sources": [
+    {
+      "file": "菜品酱汁.xlsx",
+      "sheets": [
+        "Sheet2",
+        "Sheet4"
+      ],
+      "purpose": "复合酱料 + 旧版肉料表"
+    },
+    {
+      "file": "肉类腌制操作规范(3).xlsx",
+      "sheets": "24 个有效配方表",
+      "purpose": "肉类腌制"
+    }
+  ],
+  "sauces": [
+    {
+      "id": "sauce-a-节瓜-a2",
+      "kind": "sauce",
+      "name": "A料（节瓜）",
+      "code": "A",
+      "dish": "节瓜",
+      "sourceLabel": "A 料（节瓜）",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A3:D11",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-a-节瓜-a2-i1",
+          "name": "盐",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-a-节瓜-a2-i2",
+          "name": "白糖",
+          "amount": 1250.0,
+          "unit": "g",
+          "originalText": "1250克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-a-节瓜-a2-i3",
+          "name": "味精",
+          "amount": 250.0,
+          "unit": "g",
+          "originalText": "250克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-a-节瓜-a2-i4",
+          "name": "鸡精",
+          "amount": 850.0,
+          "unit": "g",
+          "originalText": "850克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-a-节瓜-a2-i5",
+          "name": "大骨汤料",
+          "amount": 1.5,
+          "unit": "包",
+          "originalText": "1.5包",
+          "originalName": "大骨汤料",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-a-节瓜-a2-i6",
+          "name": "蚝油",
+          "amount": 2500.0,
+          "unit": "g",
+          "originalText": "2500克",
+          "originalName": "蚝油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-a-节瓜-a2-i7",
+          "name": "胡椒粉",
+          "amount": 200.0,
+          "unit": "g",
+          "originalText": "200克",
+          "originalName": "胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-a-节瓜-a2-i8",
+          "name": "家乐鸡汁",
+          "amount": 3.0,
+          "unit": "瓶",
+          "originalText": "3瓶",
+          "originalName": "家乐鸡汁",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-a-节瓜-a2-i9",
+          "name": "麻油",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "麻油",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-b-西兰花-b2",
+      "kind": "sauce",
+      "name": "B料（西兰花）",
+      "code": "B",
+      "dish": "西兰花",
+      "sourceLabel": "B 料（西兰花）",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A3:D13",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-b-西兰花-b2-i1",
+          "name": "盐",
+          "amount": 550.0,
+          "unit": "g",
+          "originalText": "550克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-b-西兰花-b2-i2",
+          "name": "白糖",
+          "amount": 1350.0,
+          "unit": "g",
+          "originalText": "1350克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-b-西兰花-b2-i3",
+          "name": "味精",
+          "amount": 250.0,
+          "unit": "g",
+          "originalText": "250克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-b-西兰花-b2-i4",
+          "name": "鸡精",
+          "amount": 850.0,
+          "unit": "g",
+          "originalText": "850克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-b-西兰花-b2-i5",
+          "name": "大骨汤料",
+          "amount": 1.0,
+          "unit": "包",
+          "originalText": "1包",
+          "originalName": "大骨汤料",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-b-西兰花-b2-i6",
+          "name": "蚝油",
+          "amount": 2500.0,
+          "unit": "g",
+          "originalText": "2500克",
+          "originalName": "蚝油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-b-西兰花-b2-i7",
+          "name": "胡椒粉",
+          "amount": 50.0,
+          "unit": "g",
+          "originalText": "50克",
+          "originalName": "胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-b-西兰花-b2-i8",
+          "name": "美极鲜",
+          "amount": 2750.0,
+          "unit": "g",
+          "originalText": "2750克",
+          "originalName": "美极鲜",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-b-西兰花-b2-i9",
+          "name": "肉味王",
+          "amount": 1.0,
+          "unit": "包",
+          "originalText": "1包",
+          "originalName": "肉味王",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-b-西兰花-b2-i10",
+          "name": "蒜蓉辣椒酱",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "蒜蓉辣椒酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-b-西兰花-b2-i11",
+          "name": "麻油",
+          "amount": 1500.0,
+          "unit": "g",
+          "originalText": "1500g",
+          "originalName": "麻油",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-d-白菜花-d15",
+      "kind": "sauce",
+      "name": "D料（白菜花）",
+      "code": "D",
+      "dish": "白菜花",
+      "sourceLabel": "D料（白菜花）",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A16:D26",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-d-白菜花-d15-i1",
+          "name": "蚝油",
+          "amount": 5000.0,
+          "unit": "g",
+          "originalText": "5000克",
+          "originalName": "蚝油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-d-白菜花-d15-i2",
+          "name": "白糖",
+          "amount": 1500.0,
+          "unit": "g",
+          "originalText": "1500克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-d-白菜花-d15-i3",
+          "name": "味精",
+          "amount": 1500.0,
+          "unit": "g",
+          "originalText": "1500克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-d-白菜花-d15-i4",
+          "name": "鸡精",
+          "amount": 1300.0,
+          "unit": "g",
+          "originalText": "1300克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-d-白菜花-d15-i5",
+          "name": "大骨汤料",
+          "amount": 1.0,
+          "unit": "包",
+          "originalText": "1包",
+          "originalName": "大骨汤料",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-d-白菜花-d15-i6",
+          "name": "老抽",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "老抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-d-白菜花-d15-i7",
+          "name": "水",
+          "amount": 22000.0,
+          "unit": "g",
+          "originalText": "22000克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-d-白菜花-d15-i8",
+          "name": "海天酱油",
+          "amount": 7500.0,
+          "unit": "g",
+          "originalText": "7500克",
+          "originalName": "海天酱油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-d-白菜花-d15-i9",
+          "name": "烧汁",
+          "amount": 3.0,
+          "unit": "瓶",
+          "originalText": "3瓶",
+          "originalName": "烧汁",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-d-白菜花-d15-i10",
+          "name": "排骨酱",
+          "amount": 1750.0,
+          "unit": "g",
+          "originalText": "1750克",
+          "originalName": "排骨酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-d-白菜花-d15-i11",
+          "name": "白酒",
+          "amount": 4.0,
+          "unit": "瓶",
+          "originalText": "4瓶",
+          "originalName": "白酒",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-e-豆腐-e15",
+      "kind": "sauce",
+      "name": "E料（豆腐）",
+      "code": "E",
+      "dish": "豆腐",
+      "sourceLabel": "E 料（豆腐）",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A16:D26",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-e-豆腐-e15-i1",
+          "name": "盐",
+          "amount": 750.0,
+          "unit": "g",
+          "originalText": "750克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-e-豆腐-e15-i2",
+          "name": "白糖",
+          "amount": 1350.0,
+          "unit": "g",
+          "originalText": "1350克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-e-豆腐-e15-i3",
+          "name": "味精",
+          "amount": 250.0,
+          "unit": "g",
+          "originalText": "250克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-e-豆腐-e15-i4",
+          "name": "鸡精",
+          "amount": 850.0,
+          "unit": "g",
+          "originalText": "850克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-e-豆腐-e15-i5",
+          "name": "大骨汤料",
+          "amount": 1.0,
+          "unit": "包",
+          "originalText": "1包",
+          "originalName": "大骨汤料",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-e-豆腐-e15-i6",
+          "name": "蚝油",
+          "amount": 2500.0,
+          "unit": "g",
+          "originalText": "2500克",
+          "originalName": "蚝油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-e-豆腐-e15-i7",
+          "name": "胡椒粉",
+          "amount": 50.0,
+          "unit": "g",
+          "originalText": "50克",
+          "originalName": "胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-e-豆腐-e15-i8",
+          "name": "美极鲜酱油",
+          "amount": 2250.0,
+          "unit": "g",
+          "originalText": "2250克",
+          "originalName": "美极鲜酱油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-e-豆腐-e15-i9",
+          "name": "蒜蓉辣椒酱",
+          "amount": 1500.0,
+          "unit": "g",
+          "originalText": "1500克",
+          "originalName": "蒜蓉辣椒酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-e-豆腐-e15-i10",
+          "name": "肉味王",
+          "amount": 1.0,
+          "unit": "包",
+          "originalText": "1包",
+          "originalName": "肉味王",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-e-豆腐-e15-i11",
+          "name": "麻油",
+          "amount": 1500.0,
+          "unit": "g",
+          "originalText": "1500g",
+          "originalName": "麻油",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-g-豆角-小炒肉-g28",
+      "kind": "sauce",
+      "name": "G料（豆角、小炒肉）",
+      "code": "G",
+      "dish": "豆角、小炒肉",
+      "sourceLabel": "G  料（豆角、小炒肉）",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A29:D38",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-g-豆角-小炒肉-g28-i1",
+          "name": "花生酱",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "花生酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-g-豆角-小炒肉-g28-i2",
+          "name": "柱候酱",
+          "amount": 16000.0,
+          "unit": "g",
+          "originalText": "16000克",
+          "originalName": "柱候酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-g-豆角-小炒肉-g28-i3",
+          "name": "海鲜酱",
+          "amount": 8000.0,
+          "unit": "g",
+          "originalText": "8000克",
+          "originalName": "海鲜酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-g-豆角-小炒肉-g28-i4",
+          "name": "排骨酱",
+          "amount": 3000.0,
+          "unit": "g",
+          "originalText": "3000克",
+          "originalName": "排骨酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-g-豆角-小炒肉-g28-i5",
+          "name": "面豉酱",
+          "amount": 5000.0,
+          "unit": "g",
+          "originalText": "5000克",
+          "originalName": "面豉酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-g-豆角-小炒肉-g28-i6",
+          "name": "白酒",
+          "amount": 3000.0,
+          "unit": "g",
+          "originalText": "3000克",
+          "originalName": "白酒",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-g-豆角-小炒肉-g28-i7",
+          "name": "鸡粉",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "鸡粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-g-豆角-小炒肉-g28-i8",
+          "name": "南乳",
+          "amount": 4000.0,
+          "unit": "g",
+          "originalText": "4000克",
+          "originalName": "南乳",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-g-豆角-小炒肉-g28-i9",
+          "name": "片糖",
+          "amount": 6000.0,
+          "unit": "g",
+          "originalText": "6000克",
+          "originalName": "片糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-g-豆角-小炒肉-g28-i10",
+          "name": "蒜蓉辣椒酱",
+          "amount": 3000.0,
+          "unit": "g",
+          "originalText": "3000克",
+          "originalName": "蒜蓉辣椒酱",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [
+        "源表标题同时写了豆角、小炒肉，未擅自拆成两个配方。"
+      ],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-h-水蛋-h28",
+      "kind": "sauce",
+      "name": "H料（水蛋）",
+      "code": "H",
+      "dish": "水蛋",
+      "sourceLabel": "H 料（水蛋）",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A29:D34",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-h-水蛋-h28-i1",
+          "name": "鸡蛋液",
+          "amount": 30.0,
+          "unit": "kg",
+          "originalText": "30kg",
+          "originalName": "鸡蛋液",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-h-水蛋-h28-i2",
+          "name": "水",
+          "amount": 45.0,
+          "unit": "kg",
+          "originalText": "45kg",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-h-水蛋-h28-i3",
+          "name": "肉末",
+          "amount": 150.0,
+          "unit": "g",
+          "originalText": "150g",
+          "originalName": "肉末",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-h-水蛋-h28-i4",
+          "name": "盐",
+          "amount": 220.0,
+          "unit": "g",
+          "originalText": "220g",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-h-水蛋-h28-i5",
+          "name": "糖",
+          "amount": 150.0,
+          "unit": "g",
+          "originalText": "150g",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-h-水蛋-h28-i6",
+          "name": "大骨汤料",
+          "amount": 150.0,
+          "unit": "g",
+          "originalText": "150g",
+          "originalName": "大骨汤料",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-k-茄子-k40",
+      "kind": "sauce",
+      "name": "K料（茄子）",
+      "code": "K",
+      "dish": "茄子",
+      "sourceLabel": "K  料（茄子）",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A41:D52",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-k-茄子-k40-i1",
+          "name": "盐",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-k-茄子-k40-i2",
+          "name": "白糖",
+          "amount": 1350.0,
+          "unit": "g",
+          "originalText": "1350克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-k-茄子-k40-i3",
+          "name": "味精",
+          "amount": 250.0,
+          "unit": "g",
+          "originalText": "250克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-k-茄子-k40-i4",
+          "name": "鸡精",
+          "amount": 850.0,
+          "unit": "g",
+          "originalText": "850克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-k-茄子-k40-i5",
+          "name": "大骨汤料",
+          "amount": 1.0,
+          "unit": "包",
+          "originalText": "1包",
+          "originalName": "大骨汤料",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-k-茄子-k40-i6",
+          "name": "蚝油",
+          "amount": 2500.0,
+          "unit": "g",
+          "originalText": "2500克",
+          "originalName": "蚝油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-k-茄子-k40-i7",
+          "name": "胡椒粉",
+          "amount": 50.0,
+          "unit": "g",
+          "originalText": "50克",
+          "originalName": "胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-k-茄子-k40-i8",
+          "name": "美极鲜酱油",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "美极鲜酱油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-k-茄子-k40-i9",
+          "name": "蒜蓉辣椒酱",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "蒜蓉辣椒酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-k-茄子-k40-i10",
+          "name": "麻油",
+          "amount": 1500.0,
+          "unit": "g",
+          "originalText": "1500克",
+          "originalName": "麻油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-k-茄子-k40-i11",
+          "name": "肉味王",
+          "amount": 1.0,
+          "unit": "包",
+          "originalText": "1包",
+          "originalName": "肉味王",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-k-茄子-k40-i12",
+          "name": "老抽",
+          "amount": 2500.0,
+          "unit": "g",
+          "originalText": "2500克",
+          "originalName": "老抽",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-c-莲藕-c40",
+      "kind": "sauce",
+      "name": "C料（莲藕）",
+      "code": "C",
+      "dish": "莲藕",
+      "sourceLabel": "C 料  (莲藕)",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A41:D51",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-c-莲藕-c40-i1",
+          "name": "海鲜酱",
+          "amount": 1200.0,
+          "unit": "g",
+          "originalText": "1200克",
+          "originalName": "海鲜酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-c-莲藕-c40-i2",
+          "name": "白糖",
+          "amount": 1500.0,
+          "unit": "g",
+          "originalText": "1500克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-c-莲藕-c40-i3",
+          "name": "味精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-c-莲藕-c40-i4",
+          "name": "鸡精",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-c-莲藕-c40-i5",
+          "name": "老抽",
+          "amount": 1500.0,
+          "unit": "g",
+          "originalText": "1500克",
+          "originalName": "老抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-c-莲藕-c40-i6",
+          "name": "海天酱油",
+          "amount": 5500.0,
+          "unit": "g",
+          "originalText": "5500克",
+          "originalName": "海天酱油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-c-莲藕-c40-i7",
+          "name": "肉味王",
+          "amount": 1.0,
+          "unit": "包",
+          "originalText": "1包",
+          "originalName": "肉味王",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-c-莲藕-c40-i8",
+          "name": "酒",
+          "amount": 400.0,
+          "unit": "g",
+          "originalText": "400克",
+          "originalName": "酒",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-c-莲藕-c40-i9",
+          "name": "南乳",
+          "amount": 8000.0,
+          "unit": "g",
+          "originalText": "8000克",
+          "originalName": "南乳",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-c-莲藕-c40-i10",
+          "name": "腐乳",
+          "amount": 3000.0,
+          "unit": "g",
+          "originalText": "3000克",
+          "originalName": "腐乳",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-c-莲藕-c40-i11",
+          "name": "五香粉",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "五香粉",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-f-香干-f55",
+      "kind": "sauce",
+      "name": "F料（香干）",
+      "code": "F",
+      "dish": "香干",
+      "sourceLabel": "F 料（香干）",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A56:D66",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-f-香干-f55-i1",
+          "name": "柱候酱",
+          "amount": 10000.0,
+          "unit": "g",
+          "originalText": "10000克",
+          "originalName": "柱候酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-f-香干-f55-i2",
+          "name": "肉味王",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "肉味王",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-f-香干-f55-i3",
+          "name": "排骨酱",
+          "amount": 5000.0,
+          "unit": "g",
+          "originalText": "5000克",
+          "originalName": "排骨酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-f-香干-f55-i4",
+          "name": "蚝油",
+          "amount": 9000.0,
+          "unit": "g",
+          "originalText": "9000克",
+          "originalName": "蚝油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-f-香干-f55-i5",
+          "name": "南乳",
+          "amount": 1.0,
+          "unit": "罐",
+          "originalText": "1罐",
+          "originalName": "南乳",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-f-香干-f55-i6",
+          "name": "生抽",
+          "amount": 3000.0,
+          "unit": "g",
+          "originalText": "3000克",
+          "originalName": "生抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-f-香干-f55-i7",
+          "name": "老抽",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "老抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-f-香干-f55-i8",
+          "name": "酒",
+          "amount": 4000.0,
+          "unit": "g",
+          "originalText": "4000克",
+          "originalName": "酒",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-f-香干-f55-i9",
+          "name": "黄片糖",
+          "amount": 5100.0,
+          "unit": "g",
+          "originalText": "5100克",
+          "originalName": "黄片糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-f-香干-f55-i10",
+          "name": "鸡粉",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "鸡粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-f-香干-f55-i11",
+          "name": "麻油",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "麻油",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-j-卤水-j55",
+      "kind": "sauce",
+      "name": "J卤水",
+      "code": "J",
+      "dish": "卤水",
+      "sourceLabel": "J 卤水",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A56:D62",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-j-卤水-j55-i1",
+          "name": "水",
+          "amount": 85000.0,
+          "unit": "g",
+          "originalText": "85000克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-j-卤水-j55-i2",
+          "name": "冰糖",
+          "amount": 1800.0,
+          "unit": "g",
+          "originalText": "1800克",
+          "originalName": "冰糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-j-卤水-j55-i3",
+          "name": "生抽",
+          "amount": 20000.0,
+          "unit": "g",
+          "originalText": "20000克",
+          "originalName": "生抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-j-卤水-j55-i4",
+          "name": "鸡精",
+          "amount": 750.0,
+          "unit": "g",
+          "originalText": "750克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-j-卤水-j55-i5",
+          "name": "鸡汁",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "鸡汁",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-j-卤水-j55-i6",
+          "name": "白酒",
+          "amount": 2.0,
+          "unit": "支",
+          "originalText": "2支",
+          "originalName": "白酒",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-j-卤水-j55-i7",
+          "name": "老抽",
+          "amount": 4000.0,
+          "unit": "g",
+          "originalText": "4000克",
+          "originalName": "老抽",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-m-糖醋-m68",
+      "kind": "sauce",
+      "name": "M料（糖醋）",
+      "code": "M",
+      "dish": "糖醋",
+      "sourceLabel": "M 料（糖醋）",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A69:D74",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-m-糖醋-m68-i1",
+          "name": "白醋",
+          "amount": 10000.0,
+          "unit": "g",
+          "originalText": "10000克",
+          "originalName": "白醋",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-m-糖醋-m68-i2",
+          "name": "白糖",
+          "amount": 7000.0,
+          "unit": "g",
+          "originalText": "7000克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-m-糖醋-m68-i3",
+          "name": "OK汁",
+          "amount": 10.0,
+          "unit": "瓶",
+          "originalText": "10瓶",
+          "originalName": "OK汁",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-m-糖醋-m68-i4",
+          "name": "喼汁",
+          "amount": 6.0,
+          "unit": "瓶",
+          "originalText": "6瓶",
+          "originalName": "喼汁",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-m-糖醋-m68-i5",
+          "name": "番茄膏",
+          "amount": 1.6,
+          "unit": "罐",
+          "originalText": "1.6罐",
+          "originalName": "番茄膏",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-m-糖醋-m68-i6",
+          "name": "盐",
+          "amount": 250.0,
+          "unit": "g",
+          "originalText": "250克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-n-咖喱-n68",
+      "kind": "sauce",
+      "name": "N料（咖喱）",
+      "code": "N",
+      "dish": "咖喱",
+      "sourceLabel": "N 料  （咖喱）",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A69:D76",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-n-咖喱-n68-i1",
+          "name": "咖喱胆",
+          "amount": 1.0,
+          "unit": "罐",
+          "originalText": "1罐",
+          "originalName": "咖喱胆",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-n-咖喱-n68-i2",
+          "name": "黄姜粉",
+          "amount": 10.0,
+          "unit": "盒",
+          "originalText": "10盒",
+          "originalName": "黄姜粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-n-咖喱-n68-i3",
+          "name": "椰浆",
+          "amount": 24.0,
+          "unit": "瓶",
+          "originalText": "24瓶",
+          "originalName": "椰浆",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-n-咖喱-n68-i4",
+          "name": "花奶",
+          "amount": 10.0,
+          "unit": "瓶",
+          "originalText": "10瓶",
+          "originalName": "花奶",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-n-咖喱-n68-i5",
+          "name": "花生酱",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "花生酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-n-咖喱-n68-i6",
+          "name": "片糖",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "片糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-n-咖喱-n68-i7",
+          "name": "盐",
+          "amount": 200.0,
+          "unit": "g",
+          "originalText": "200克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-n-咖喱-n68-i8",
+          "name": "鸡精",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-p-沙茶味-p79",
+      "kind": "sauce",
+      "name": "P料（沙茶味）",
+      "code": "P",
+      "dish": "沙茶味",
+      "sourceLabel": "P料 （沙茶味）",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A80:D87",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-p-沙茶味-p79-i1",
+          "name": "沙茶酱",
+          "amount": 20000.0,
+          "unit": "g",
+          "originalText": "20000克",
+          "originalName": "沙茶酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-p-沙茶味-p79-i2",
+          "name": "蚝油",
+          "amount": 5000.0,
+          "unit": "g",
+          "originalText": "5000克",
+          "originalName": "蚝油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-p-沙茶味-p79-i3",
+          "name": "柱候酱",
+          "amount": 10000.0,
+          "unit": "g",
+          "originalText": "10000克",
+          "originalName": "柱候酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-p-沙茶味-p79-i4",
+          "name": "老抽",
+          "amount": 5500.0,
+          "unit": "g",
+          "originalText": "5500克",
+          "originalName": "老抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-p-沙茶味-p79-i5",
+          "name": "海天酱油",
+          "amount": 5500.0,
+          "unit": "g",
+          "originalText": "5500克",
+          "originalName": "海天酱油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-p-沙茶味-p79-i6",
+          "name": "胡椒粉",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-p-沙茶味-p79-i7",
+          "name": "白酒",
+          "amount": 4000.0,
+          "unit": "g",
+          "originalText": "4000克",
+          "originalName": "白酒",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-p-沙茶味-p79-i8",
+          "name": "白糖",
+          "amount": 4000.0,
+          "unit": "g",
+          "originalText": "4000克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-q-红烧肉-q79",
+      "kind": "sauce",
+      "name": "Q料（红烧肉）",
+      "code": "Q",
+      "dish": "红烧肉",
+      "sourceLabel": "Q料（红烧肉）",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A80:D89",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-q-红烧肉-q79-i1",
+          "name": "白冰糖",
+          "amount": 6000.0,
+          "unit": "g",
+          "originalText": "6000克",
+          "originalName": "白冰糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-q-红烧肉-q79-i2",
+          "name": "盐",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-q-红烧肉-q79-i3",
+          "name": "生抽",
+          "amount": 2300.0,
+          "unit": "g",
+          "originalText": "2300克",
+          "originalName": "生抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-q-红烧肉-q79-i4",
+          "name": "糯米酒",
+          "amount": 3000.0,
+          "unit": "g",
+          "originalText": "3000克",
+          "originalName": "糯米酒",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-q-红烧肉-q79-i5",
+          "name": "香叶",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "香叶",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-q-红烧肉-q79-i6",
+          "name": "八角",
+          "amount": 50.0,
+          "unit": "g",
+          "originalText": "50克",
+          "originalName": "八角",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-q-红烧肉-q79-i7",
+          "name": "桂皮",
+          "amount": 50.0,
+          "unit": "g",
+          "originalText": "50克",
+          "originalName": "桂皮",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-q-红烧肉-q79-i8",
+          "name": "老抽",
+          "amount": 1500.0,
+          "unit": "g",
+          "originalText": "1500克",
+          "originalName": "老抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-q-红烧肉-q79-i9",
+          "name": "蚝油",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "蚝油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-q-红烧肉-q79-i10",
+          "name": "红曲米粉",
+          "amount": 200.0,
+          "unit": "g",
+          "originalText": "200克",
+          "originalName": "红曲米粉",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-r-烧汁-r92",
+      "kind": "sauce",
+      "name": "R料（烧汁）",
+      "code": "R",
+      "dish": "烧汁",
+      "sourceLabel": "R料（烧汁）",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A93:D99",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-r-烧汁-r92-i1",
+          "name": "生抽",
+          "amount": 20000.0,
+          "unit": "g",
+          "originalText": "20000克",
+          "originalName": "生抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-r-烧汁-r92-i2",
+          "name": "白酒",
+          "amount": 10000.0,
+          "unit": "g",
+          "originalText": "10000克",
+          "originalName": "白酒",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-r-烧汁-r92-i3",
+          "name": "白糖",
+          "amount": 15000.0,
+          "unit": "g",
+          "originalText": "15000克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-r-烧汁-r92-i4",
+          "name": "味精",
+          "amount": 4000.0,
+          "unit": "g",
+          "originalText": "4000克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-r-烧汁-r92-i5",
+          "name": "家乐烧汁",
+          "amount": 15000.0,
+          "unit": "g",
+          "originalText": "15000克",
+          "originalName": "家乐烧汁",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-r-烧汁-r92-i6",
+          "name": "麦芽糖",
+          "amount": 5000.0,
+          "unit": "g",
+          "originalText": "5000克",
+          "originalName": "麦芽糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-r-烧汁-r92-i7",
+          "name": "老抽",
+          "amount": 3000.0,
+          "unit": "g",
+          "originalText": "3000克",
+          "originalName": "老抽",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-s-黑椒汁-s92",
+      "kind": "sauce",
+      "name": "S料（黑椒汁）",
+      "code": "S",
+      "dish": "黑椒汁",
+      "sourceLabel": "S料（黑椒汁）",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A93:D102",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-s-黑椒汁-s92-i1",
+          "name": "生抽",
+          "amount": 20000.0,
+          "unit": "g",
+          "originalText": "20000克",
+          "originalName": "生抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-s-黑椒汁-s92-i2",
+          "name": "白酒",
+          "amount": 10000.0,
+          "unit": "g",
+          "originalText": "10000克",
+          "originalName": "白酒",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-s-黑椒汁-s92-i3",
+          "name": "白糖",
+          "amount": 15000.0,
+          "unit": "g",
+          "originalText": "15000克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-s-黑椒汁-s92-i4",
+          "name": "白胡椒粉",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "白胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-s-黑椒汁-s92-i5",
+          "name": "家乐烧汁",
+          "amount": 15000.0,
+          "unit": "g",
+          "originalText": "15000克",
+          "originalName": "家乐烧汁",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-s-黑椒汁-s92-i6",
+          "name": "麦芽糖",
+          "amount": 5000.0,
+          "unit": "g",
+          "originalText": "5000克",
+          "originalName": "麦芽糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-s-黑椒汁-s92-i7",
+          "name": "老抽",
+          "amount": 5000.0,
+          "unit": "g",
+          "originalText": "5000克",
+          "originalName": "老抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-s-黑椒汁-s92-i8",
+          "name": "蒜蓉辣椒酱",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "蒜蓉辣椒酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-s-黑椒汁-s92-i9",
+          "name": "黑胡椒碎",
+          "amount": 6000.0,
+          "unit": "g",
+          "originalText": "6000克",
+          "originalName": "黑胡椒碎",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-s-黑椒汁-s92-i10",
+          "name": "味精",
+          "amount": 4000.0,
+          "unit": "g",
+          "originalText": "4000克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [
+        "源表另有一个同名编号 S 的「金汤」配方，系统按名称分开保存，未合并。"
+      ],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-y-罗宋味-y107",
+      "kind": "sauce",
+      "name": "Y料（罗宋味）",
+      "code": "Y",
+      "dish": "罗宋味",
+      "sourceLabel": "Y料（罗宋味）",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A108:D114",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-y-罗宋味-y107-i1",
+          "name": "番茄膏",
+          "amount": 6.0,
+          "unit": "罐",
+          "originalText": "6罐",
+          "originalName": "番茄膏",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-y-罗宋味-y107-i2",
+          "name": "淡奶",
+          "amount": 24.0,
+          "unit": "罐",
+          "originalText": "24罐",
+          "originalName": "淡奶",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-y-罗宋味-y107-i3",
+          "name": "黑胡椒碎",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "黑胡椒碎",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-y-罗宋味-y107-i4",
+          "name": "五香粉",
+          "amount": 50.0,
+          "unit": "g",
+          "originalText": "50克",
+          "originalName": "五香粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-y-罗宋味-y107-i5",
+          "name": "白糖",
+          "amount": 10000.0,
+          "unit": "g",
+          "originalText": "10000克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-y-罗宋味-y107-i6",
+          "name": "白醋",
+          "amount": 6000.0,
+          "unit": "g",
+          "originalText": "6000克",
+          "originalName": "白醋",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-y-罗宋味-y107-i7",
+          "name": "盐",
+          "amount": 250.0,
+          "unit": "g",
+          "originalText": "250克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-x-豉汁味-x107",
+      "kind": "sauce",
+      "name": "X料（豉汁味）",
+      "code": "X",
+      "dish": "豉汁味",
+      "sourceLabel": "X料（豉汁味）",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A108:D118",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-x-豉汁味-x107-i1",
+          "name": "豆豉",
+          "amount": 8.0,
+          "unit": "包",
+          "originalText": "8包",
+          "originalName": "豆豉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-x-豉汁味-x107-i2",
+          "name": "蒜蓉辣椒酱",
+          "amount": 4000.0,
+          "unit": "g",
+          "originalText": "4000克",
+          "originalName": "蒜蓉辣椒酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-x-豉汁味-x107-i3",
+          "name": "蒜蓉",
+          "amount": 10000.0,
+          "unit": "g",
+          "originalText": "10000克",
+          "originalName": "蒜蓉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-x-豉汁味-x107-i4",
+          "name": "姜末",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "姜末",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-x-豉汁味-x107-i5",
+          "name": "生抽",
+          "amount": 10000.0,
+          "unit": "g",
+          "originalText": "10000克",
+          "originalName": "生抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-x-豉汁味-x107-i6",
+          "name": "盐",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-x-豉汁味-x107-i7",
+          "name": "糖",
+          "amount": 5000.0,
+          "unit": "g",
+          "originalText": "5000克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-x-豉汁味-x107-i8",
+          "name": "鸡粉",
+          "amount": 5000.0,
+          "unit": "g",
+          "originalText": "5000克",
+          "originalName": "鸡粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-x-豉汁味-x107-i9",
+          "name": "味精",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-x-豉汁味-x107-i10",
+          "name": "白酒",
+          "amount": 4500.0,
+          "unit": "g",
+          "originalText": "4500克",
+          "originalName": "白酒",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-x-豉汁味-x107-i11",
+          "name": "肉味王",
+          "amount": 5000.0,
+          "unit": "g",
+          "originalText": "5000克",
+          "originalName": "肉味王",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-z-鱼香-z122",
+      "kind": "sauce",
+      "name": "Z料（鱼香）",
+      "code": "Z",
+      "dish": "鱼香",
+      "sourceLabel": "Z料（鱼香）",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A123:D130",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-z-鱼香-z122-i1",
+          "name": "陈醋4两",
+          "amount": 5000.0,
+          "unit": "g",
+          "originalText": "5000克",
+          "originalName": "陈醋4两",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-z-鱼香-z122-i2",
+          "name": "美极8两",
+          "amount": 11000.0,
+          "unit": "g",
+          "originalText": "11000克",
+          "originalName": "美极8两",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-z-鱼香-z122-i3",
+          "name": "急汁3两",
+          "amount": 4000.0,
+          "unit": "g",
+          "originalText": "4000克",
+          "originalName": "急汁3两",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-z-鱼香-z122-i4",
+          "name": "冰糖1斤",
+          "amount": 120000.0,
+          "unit": "g",
+          "originalText": "120000克",
+          "originalName": "冰糖1斤",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-z-鱼香-z122-i5",
+          "name": "蜂蜜3两",
+          "amount": 4000.0,
+          "unit": "g",
+          "originalText": "4000克",
+          "originalName": "蜂蜜3两",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-z-鱼香-z122-i6",
+          "name": "水2斤",
+          "amount": 250000.0,
+          "unit": "g",
+          "originalText": "250000克",
+          "originalName": "水2斤",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-z-鱼香-z122-i7",
+          "name": "烧汁1斤",
+          "amount": 120000.0,
+          "unit": "g",
+          "originalText": "120000克",
+          "originalName": "烧汁1斤",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-z-鱼香-z122-i8",
+          "name": "味精2两",
+          "amount": 2500.0,
+          "unit": "g",
+          "originalText": "2500克",
+          "originalName": "味精2两",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "blocked",
+      "issues": [
+        "原料名称本身含有「4两/8两/1斤」等用量，数量列却是 5000克/110000克 等大数值；无法判断哪一列是真实用量，已锁定待核对。"
+      ],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-l-蚝油-l122",
+      "kind": "sauce",
+      "name": "L料（蚝油）",
+      "code": "L",
+      "dish": "蚝油",
+      "sourceLabel": "L料（蚝油）",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A123:D128",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [
+        {
+          "id": "sauce-l-蚝油-l122-i1",
+          "name": "蚝油",
+          "amount": 7500.0,
+          "unit": "g",
+          "originalText": "7500克",
+          "originalName": "蚝油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-l-蚝油-l122-i2",
+          "name": "白糖",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-l-蚝油-l122-i3",
+          "name": "味精",
+          "amount": 200.0,
+          "unit": "g",
+          "originalText": "200克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-l-蚝油-l122-i4",
+          "name": "鸡精",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-l-蚝油-l122-i5",
+          "name": "盐",
+          "amount": 50.0,
+          "unit": "g",
+          "originalText": "50克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "sauce-l-蚝油-l122-i6",
+          "name": "老抽",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "老抽",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-s-金汤-s133",
+      "kind": "sauce",
+      "name": "S料（金汤）",
+      "code": "S",
+      "dish": "金汤",
+      "sourceLabel": "S料（金汤）",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A134:D140",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [],
+      "status": "blocked",
+      "issues": [
+        "源表该配方为空或标题不完整，未提取到任何原料；已保留占位记录，待人工补充。"
+      ],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "sauce-t-未命名-t133",
+      "kind": "sauce",
+      "name": "T料（未命名）",
+      "code": "T",
+      "dish": "未命名",
+      "sourceLabel": "T料（",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet2",
+      "sourceRange": "A134:D140",
+      "standardBatchWeight": null,
+      "batchWeightUnit": "kg",
+      "batchWeightSource": "unset",
+      "ingredients": [],
+      "status": "blocked",
+      "issues": [
+        "源表该配方为空或标题不完整，未提取到任何原料；已保留占位记录，待人工补充。"
+      ],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    }
+  ],
+  "marinades": [
+    {
+      "id": "marinade-鲜猪肉片-鲜猪肉片",
+      "kind": "marinade",
+      "name": "鲜猪肉片",
+      "meatName": "猪肉片",
+      "sourceLabel": "肉片（75公斤）",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "鲜猪肉片",
+      "sourceRange": "B4:I5",
+      "standardMeatWeight": 75,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-鲜猪肉片-鲜猪肉片-i1",
+          "name": "油",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鲜猪肉片-鲜猪肉片-i2",
+          "name": "食粉",
+          "amount": 800.0,
+          "unit": "g",
+          "originalText": "800克",
+          "originalName": "食粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鲜猪肉片-鲜猪肉片-i3",
+          "name": "盐",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鲜猪肉片-鲜猪肉片-i4",
+          "name": "糖",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鲜猪肉片-鲜猪肉片-i5",
+          "name": "鸡精",
+          "amount": 900.0,
+          "unit": "g",
+          "originalText": "900克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鲜猪肉片-鲜猪肉片-i6",
+          "name": "味精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鲜猪肉片-鲜猪肉片-i7",
+          "name": "生粉",
+          "amount": 1500.0,
+          "unit": "g",
+          "originalText": "1500克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鲜猪肉片-鲜猪肉片-i8",
+          "name": "水",
+          "amount": 5000.0,
+          "unit": "g",
+          "originalText": "5000克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-新鲜猪肉丝-鲜肉丝",
+      "kind": "marinade",
+      "name": "新鲜猪肉丝",
+      "meatName": "猪肉丝",
+      "sourceLabel": "肉丝（75公斤）",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "鲜肉丝",
+      "sourceRange": "B4:I5",
+      "standardMeatWeight": 75,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-新鲜猪肉丝-鲜肉丝-i1",
+          "name": "油",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-新鲜猪肉丝-鲜肉丝-i2",
+          "name": "水",
+          "amount": 9000.0,
+          "unit": "g",
+          "originalText": "9000克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-新鲜猪肉丝-鲜肉丝-i3",
+          "name": "盐",
+          "amount": 150.0,
+          "unit": "g",
+          "originalText": "150克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-新鲜猪肉丝-鲜肉丝-i4",
+          "name": "糖",
+          "amount": 150.0,
+          "unit": "g",
+          "originalText": "150克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-新鲜猪肉丝-鲜肉丝-i5",
+          "name": "鸡精",
+          "amount": 900.0,
+          "unit": "g",
+          "originalText": "900克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-新鲜猪肉丝-鲜肉丝-i6",
+          "name": "味精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-新鲜猪肉丝-鲜肉丝-i7",
+          "name": "生粉",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-毛毛肉丝-毛毛肉丝",
+      "kind": "marinade",
+      "name": "毛毛肉丝",
+      "meatName": "毛毛肉",
+      "sourceLabel": "毛毛肉（75公斤）",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "毛毛肉丝",
+      "sourceRange": "B4:I5",
+      "standardMeatWeight": 75,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-毛毛肉丝-毛毛肉丝-i1",
+          "name": "油",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-毛毛肉丝-毛毛肉丝-i2",
+          "name": "食粉",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "食粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-毛毛肉丝-毛毛肉丝-i3",
+          "name": "盐",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-毛毛肉丝-毛毛肉丝-i4",
+          "name": "糖",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-毛毛肉丝-毛毛肉丝-i5",
+          "name": "鸡精",
+          "amount": 900.0,
+          "unit": "g",
+          "originalText": "900克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-毛毛肉丝-毛毛肉丝-i6",
+          "name": "味精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-毛毛肉丝-毛毛肉丝-i7",
+          "name": "生粉",
+          "amount": 3500.0,
+          "unit": "g",
+          "originalText": "3500克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-毛毛肉丝-毛毛肉丝-i8",
+          "name": "水",
+          "amount": 19000.0,
+          "unit": "g",
+          "originalText": "19000克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-黑椒鸡扒-黑椒鸡扒",
+      "kind": "marinade",
+      "name": "黑椒鸡扒",
+      "meatName": "鸡扒",
+      "sourceLabel": "黑椒鸡扒 （100公斤）",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "黑椒鸡扒",
+      "sourceRange": "C4:H5",
+      "standardMeatWeight": 100,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-黑椒鸡扒-黑椒鸡扒-i1",
+          "name": "盐",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-黑椒鸡扒-黑椒鸡扒-i2",
+          "name": "味精",
+          "amount": 200.0,
+          "unit": "g",
+          "originalText": "200克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-黑椒鸡扒-黑椒鸡扒-i3",
+          "name": "鸡精",
+          "amount": 400.0,
+          "unit": "g",
+          "originalText": "400克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-黑椒鸡扒-黑椒鸡扒-i4",
+          "name": "生抽",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "生抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-黑椒鸡扒-黑椒鸡扒-i5",
+          "name": "和风烧汁",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "和风烧汁",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-黑椒鸡扒-黑椒鸡扒-i6",
+          "name": "蚝油",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "蚝油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-黑椒鸡扒-黑椒鸡扒-i7",
+          "name": "黑椒粉",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "黑椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-黑椒鸡扒-黑椒鸡扒-i8",
+          "name": "白糖",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-黑椒鸡扒-黑椒鸡扒-i9",
+          "name": "食粉",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "食粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-黑椒鸡扒-黑椒鸡扒-i10",
+          "name": "生粉",
+          "amount": 3500.0,
+          "unit": "g",
+          "originalText": "3500克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-黑椒鸡扒-黑椒鸡扒-i11",
+          "name": "白胡椒粉",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "白胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-黑椒鸡扒-黑椒鸡扒-i12",
+          "name": "蒜蓉洋葱水",
+          "amount": 10.0,
+          "unit": "kg",
+          "originalText": "10千克",
+          "originalName": "蒜蓉洋葱水",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-奥尔良鸡扒-奥尔良鸡扒",
+      "kind": "marinade",
+      "name": "奥尔良鸡扒",
+      "meatName": "鸡扒",
+      "sourceLabel": "奥尔良鸡扒（100kg）",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "奥尔良鸡扒",
+      "sourceRange": "C4:G5",
+      "standardMeatWeight": 100,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-奥尔良鸡扒-奥尔良鸡扒-i1",
+          "name": "奥尔良粉",
+          "amount": 6.0,
+          "unit": "包",
+          "originalText": "6包",
+          "originalName": "奥尔良粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-奥尔良鸡扒-奥尔良鸡扒-i2",
+          "name": "生抽",
+          "amount": 400.0,
+          "unit": "g",
+          "originalText": "400克",
+          "originalName": "生抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-奥尔良鸡扒-奥尔良鸡扒-i3",
+          "name": "味精",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-奥尔良鸡扒-奥尔良鸡扒-i4",
+          "name": "白胡椒粉",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "白胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-奥尔良鸡扒-奥尔良鸡扒-i5",
+          "name": "食粉",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "食粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-奥尔良鸡扒-奥尔良鸡扒-i6",
+          "name": "椒盐",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "椒盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-奥尔良鸡扒-奥尔良鸡扒-i7",
+          "name": "白糖",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-奥尔良鸡扒-奥尔良鸡扒-i8",
+          "name": "鸡精",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-奥尔良鸡扒-奥尔良鸡扒-i9",
+          "name": "鸡汁",
+          "amount": 200.0,
+          "unit": "g",
+          "originalText": "200克",
+          "originalName": "鸡汁",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-奥尔良鸡扒-奥尔良鸡扒-i10",
+          "name": "水",
+          "amount": 5000.0,
+          "unit": "g",
+          "originalText": "5000克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-鸡腿-鸡翅-鸡腿-鸡翅",
+      "kind": "marinade",
+      "name": "鸡腿、鸡翅",
+      "meatName": "鸡腿、鸡翅",
+      "sourceLabel": "鸡腿、鸡翅（100公斤）",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "鸡腿、鸡翅",
+      "sourceRange": "B4:I5",
+      "standardMeatWeight": 100,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-鸡腿-鸡翅-鸡腿-鸡翅-i1",
+          "name": "食粉",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "食粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鸡腿-鸡翅-鸡腿-鸡翅-i2",
+          "name": "盐",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鸡腿-鸡翅-鸡腿-鸡翅-i3",
+          "name": "白糖",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鸡腿-鸡翅-鸡腿-鸡翅-i4",
+          "name": "鸡精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鸡腿-鸡翅-鸡腿-鸡翅-i5",
+          "name": "料酒",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "料酒",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鸡腿-鸡翅-鸡腿-鸡翅-i6",
+          "name": "味精",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鸡腿-鸡翅-鸡腿-鸡翅-i7",
+          "name": "姜片",
+          "amount": 1500.0,
+          "unit": "g",
+          "originalText": "1500克",
+          "originalName": "姜片",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鸡腿-鸡翅-鸡腿-鸡翅-i8",
+          "name": "水",
+          "amount": 1500.0,
+          "unit": "g",
+          "originalText": "1500克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-鸡肉-鸭肉-鸡肉-鸭肉",
+      "kind": "marinade",
+      "name": "鸡肉、鸭肉",
+      "meatName": "鸡肉、鸭肉",
+      "sourceLabel": "鸡、鸭肉（75公斤）",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "鸡肉、鸭肉",
+      "sourceRange": "B4:I5",
+      "standardMeatWeight": 75,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-鸡肉-鸭肉-鸡肉-鸭肉-i1",
+          "name": "油",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鸡肉-鸭肉-鸡肉-鸭肉-i2",
+          "name": "食粉",
+          "amount": 800.0,
+          "unit": "g",
+          "originalText": "800克",
+          "originalName": "食粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鸡肉-鸭肉-鸡肉-鸭肉-i3",
+          "name": "盐",
+          "amount": 400.0,
+          "unit": "g",
+          "originalText": "400克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鸡肉-鸭肉-鸡肉-鸭肉-i4",
+          "name": "糖",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鸡肉-鸭肉-鸡肉-鸭肉-i5",
+          "name": "鸡精",
+          "amount": 900.0,
+          "unit": "g",
+          "originalText": "900克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鸡肉-鸭肉-鸡肉-鸭肉-i6",
+          "name": "味精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鸡肉-鸭肉-鸡肉-鸭肉-i7",
+          "name": "生粉",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鸡肉-鸭肉-鸡肉-鸭肉-i8",
+          "name": "水",
+          "amount": 3000.0,
+          "unit": "g",
+          "originalText": "3000克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-排骨-排骨",
+      "kind": "marinade",
+      "name": "排骨",
+      "meatName": "排骨",
+      "sourceLabel": "排骨（75公斤）",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "排骨",
+      "sourceRange": "B4:H5",
+      "standardMeatWeight": 75,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-排骨-排骨-i1",
+          "name": "食粉",
+          "amount": 800.0,
+          "unit": "g",
+          "originalText": "800克",
+          "originalName": "食粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-排骨-排骨-i2",
+          "name": "盐",
+          "amount": 200.0,
+          "unit": "g",
+          "originalText": "200克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-排骨-排骨-i3",
+          "name": "糖",
+          "amount": 400.0,
+          "unit": "g",
+          "originalText": "400克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-排骨-排骨-i4",
+          "name": "鸡精",
+          "amount": 900.0,
+          "unit": "g",
+          "originalText": "900克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-排骨-排骨-i5",
+          "name": "味精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-排骨-排骨-i6",
+          "name": "生粉",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-排骨-排骨-i7",
+          "name": "水",
+          "amount": 4000.0,
+          "unit": "g",
+          "originalText": "4000克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-蒜香排骨-蒜香排骨",
+      "kind": "marinade",
+      "name": "蒜香排骨",
+      "meatName": "排骨",
+      "sourceLabel": "排骨（75公斤）",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "蒜香排骨",
+      "sourceRange": "B4:I5",
+      "standardMeatWeight": 75,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-蒜香排骨-蒜香排骨-i1",
+          "name": "食粉",
+          "amount": 800.0,
+          "unit": "g",
+          "originalText": "800克",
+          "originalName": "食粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香排骨-蒜香排骨-i2",
+          "name": "盐",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香排骨-蒜香排骨-i3",
+          "name": "糖",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香排骨-蒜香排骨-i4",
+          "name": "鸡精",
+          "amount": 900.0,
+          "unit": "g",
+          "originalText": "900克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香排骨-蒜香排骨-i5",
+          "name": "味精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香排骨-蒜香排骨-i6",
+          "name": "生粉",
+          "amount": 6.0,
+          "unit": "kg",
+          "originalText": "6千克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香排骨-蒜香排骨-i7",
+          "name": "水",
+          "amount": 9.0,
+          "unit": "kg",
+          "originalText": "9千克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香排骨-蒜香排骨-i8",
+          "name": "蒜香粉",
+          "amount": 2.0,
+          "unit": "盒",
+          "originalText": "2盒",
+          "originalName": "蒜香粉",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-孜然鸡翅根-孜然鸡翅根",
+      "kind": "marinade",
+      "name": "孜然鸡翅根",
+      "meatName": "鸡翅根",
+      "sourceLabel": "孜然鸡翅根（80公斤）",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "孜然鸡翅根",
+      "sourceRange": "C4:H5",
+      "standardMeatWeight": 80,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-孜然鸡翅根-孜然鸡翅根-i1",
+          "name": "孜然腌料",
+          "amount": 2.0,
+          "unit": "kg",
+          "originalText": "2kg",
+          "originalName": "孜然腌料",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-孜然鸡翅根-孜然鸡翅根-i2",
+          "name": "味精",
+          "amount": 1.0,
+          "unit": "kg",
+          "originalText": "1kg",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-孜然鸡翅根-孜然鸡翅根-i3",
+          "name": "生粉",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500g",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-孜然鸡翅根-孜然鸡翅根-i4",
+          "name": "老抽",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "老抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-孜然鸡翅根-孜然鸡翅根-i5",
+          "name": "孜然粉",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "孜然粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-孜然鸡翅根-孜然鸡翅根-i6",
+          "name": "食粉",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "食粉",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-豉汁蒸排骨-豉汁蒸排骨",
+      "kind": "marinade",
+      "name": "豉汁蒸排骨",
+      "meatName": "排骨",
+      "sourceLabel": "排骨（75公斤）",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "豉汁蒸排骨",
+      "sourceRange": "B4:I5",
+      "standardMeatWeight": 75,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-豉汁蒸排骨-豉汁蒸排骨-i1",
+          "name": "食粉",
+          "amount": 800.0,
+          "unit": "g",
+          "originalText": "800克",
+          "originalName": "食粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豉汁蒸排骨-豉汁蒸排骨-i2",
+          "name": "盐",
+          "amount": 200.0,
+          "unit": "g",
+          "originalText": "200克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豉汁蒸排骨-豉汁蒸排骨-i3",
+          "name": "糖",
+          "amount": 400.0,
+          "unit": "g",
+          "originalText": "400克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豉汁蒸排骨-豉汁蒸排骨-i4",
+          "name": "鸡精",
+          "amount": 900.0,
+          "unit": "g",
+          "originalText": "900克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豉汁蒸排骨-豉汁蒸排骨-i5",
+          "name": "味精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豉汁蒸排骨-豉汁蒸排骨-i6",
+          "name": "生粉",
+          "amount": 700.0,
+          "unit": "g",
+          "originalText": "700克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豉汁蒸排骨-豉汁蒸排骨-i7",
+          "name": "水",
+          "amount": 4000.0,
+          "unit": "g",
+          "originalText": "4000克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豉汁蒸排骨-豉汁蒸排骨-i8",
+          "name": "豆豉",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "豆豉",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-冬菇蒸鸡-冬菇蒸鸡",
+      "kind": "marinade",
+      "name": "冬菇蒸鸡",
+      "meatName": "鸡肉",
+      "sourceLabel": "蒸鸡(150斤)",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "冬菇蒸鸡",
+      "sourceRange": "B4:K5",
+      "standardMeatWeight": 75,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-冬菇蒸鸡-冬菇蒸鸡-i1",
+          "name": "麻油",
+          "amount": 350.0,
+          "unit": "g",
+          "originalText": "350克",
+          "originalName": "麻油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇蒸鸡-冬菇蒸鸡-i2",
+          "name": "胡椒粉",
+          "amount": 150.0,
+          "unit": "g",
+          "originalText": "150克",
+          "originalName": "胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇蒸鸡-冬菇蒸鸡-i3",
+          "name": "盐",
+          "amount": 150.0,
+          "unit": "g",
+          "originalText": "150克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇蒸鸡-冬菇蒸鸡-i4",
+          "name": "糖",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇蒸鸡-冬菇蒸鸡-i5",
+          "name": "鸡精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇蒸鸡-冬菇蒸鸡-i6",
+          "name": "味精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇蒸鸡-冬菇蒸鸡-i7",
+          "name": "生粉",
+          "amount": 1800.0,
+          "unit": "g",
+          "originalText": "1800克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇蒸鸡-冬菇蒸鸡-i8",
+          "name": "生抽",
+          "amount": 1500.0,
+          "unit": "g",
+          "originalText": "1500克",
+          "originalName": "生抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇蒸鸡-冬菇蒸鸡-i9",
+          "name": "水",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇蒸鸡-冬菇蒸鸡-i10",
+          "name": "老抽",
+          "amount": 900.0,
+          "unit": "g",
+          "originalText": "900克",
+          "originalName": "老抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇蒸鸡-冬菇蒸鸡-i11",
+          "name": "姜",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "姜",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇蒸鸡-冬菇蒸鸡-i12",
+          "name": "油",
+          "amount": 1500.0,
+          "unit": "g",
+          "originalText": "1500克",
+          "originalName": "油",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-炒鸡-炒鸡",
+      "kind": "marinade",
+      "name": "炒鸡",
+      "meatName": "鸡肉",
+      "sourceLabel": "炒鸡(200斤)",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "炒鸡",
+      "sourceRange": "B4:I5",
+      "standardMeatWeight": 100,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-炒鸡-炒鸡-i1",
+          "name": "麻油",
+          "amount": 350.0,
+          "unit": "g",
+          "originalText": "350克",
+          "originalName": "麻油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-炒鸡-炒鸡-i2",
+          "name": "胡椒粉",
+          "amount": 80.0,
+          "unit": "g",
+          "originalText": "80克",
+          "originalName": "胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-炒鸡-炒鸡-i3",
+          "name": "盐",
+          "amount": 167.0,
+          "unit": "g",
+          "originalText": "167克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-炒鸡-炒鸡-i4",
+          "name": "糖",
+          "amount": 800.0,
+          "unit": "g",
+          "originalText": "800克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-炒鸡-炒鸡-i5",
+          "name": "鸡精",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-炒鸡-炒鸡-i6",
+          "name": "味精",
+          "amount": 150.0,
+          "unit": "g",
+          "originalText": "150克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-炒鸡-炒鸡-i7",
+          "name": "生粉",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-炒鸡-炒鸡-i8",
+          "name": "生抽",
+          "amount": 1050.0,
+          "unit": "g",
+          "originalText": "1050克",
+          "originalName": "生抽",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-孜然排骨-孜然排骨",
+      "kind": "marinade",
+      "name": "孜然排骨",
+      "meatName": "排骨",
+      "sourceLabel": "排骨（80公斤）",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "孜然排骨",
+      "sourceRange": "C4:E5",
+      "standardMeatWeight": 80,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-孜然排骨-孜然排骨-i1",
+          "name": "孜然腌料",
+          "amount": 2.0,
+          "unit": "kg",
+          "originalText": "2kg",
+          "originalName": "孜然腌料",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-孜然排骨-孜然排骨-i2",
+          "name": "味精",
+          "amount": 1.0,
+          "unit": "kg",
+          "originalText": "1kg",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-孜然排骨-孜然排骨-i3",
+          "name": "生粉",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500g",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-豆豉排骨-豆豉排骨",
+      "kind": "marinade",
+      "name": "豆豉排骨",
+      "meatName": "排骨",
+      "sourceLabel": "排骨（70公斤）",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "豆豉排骨",
+      "sourceRange": "B4:I5",
+      "standardMeatWeight": 70,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-豆豉排骨-豆豉排骨-i1",
+          "name": "食粉",
+          "amount": 450.0,
+          "unit": "g",
+          "originalText": "450克",
+          "originalName": "食粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豆豉排骨-豆豉排骨-i2",
+          "name": "盐",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豆豉排骨-豆豉排骨-i3",
+          "name": "糖",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豆豉排骨-豆豉排骨-i4",
+          "name": "鸡精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豆豉排骨-豆豉排骨-i5",
+          "name": "味精",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豆豉排骨-豆豉排骨-i6",
+          "name": "生粉",
+          "amount": 1500.0,
+          "unit": "g",
+          "originalText": "1500克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豆豉排骨-豆豉排骨-i7",
+          "name": "水",
+          "amount": 19000.0,
+          "unit": "g",
+          "originalText": "19000克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豆豉排骨-豆豉排骨-i8",
+          "name": "豆豉",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "豆豉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豆豉排骨-豆豉排骨-i9",
+          "name": "老抽",
+          "amount": 800.0,
+          "unit": "g",
+          "originalText": "800克",
+          "originalName": "老抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豆豉排骨-豆豉排骨-i10",
+          "name": "蚝油",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "蚝油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豆豉排骨-豆豉排骨-i11",
+          "name": "蒜蓉辣椒酱",
+          "amount": 800.0,
+          "unit": "g",
+          "originalText": "800克",
+          "originalName": "蒜蓉辣椒酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豆豉排骨-豆豉排骨-i12",
+          "name": "姜",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "姜",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豆豉排骨-豆豉排骨-i13",
+          "name": "蒜蓉",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "蒜蓉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豆豉排骨-豆豉排骨-i14",
+          "name": "味极鲜",
+          "amount": 1500.0,
+          "unit": "g",
+          "originalText": "1500克",
+          "originalName": "味极鲜",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豆豉排骨-豆豉排骨-i15",
+          "name": "酒",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "酒",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-豆豉排骨-豆豉排骨-i16",
+          "name": "散装胡椒粉",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "散装胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-奥尔良鸡翅根-奥尔良鸡翅根",
+      "kind": "marinade",
+      "name": "奥尔良鸡翅根",
+      "meatName": "鸡翅根",
+      "sourceLabel": "奥尔良鸡翅根（80kg）",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "奥尔良鸡翅根",
+      "sourceRange": "C4:G5",
+      "standardMeatWeight": 80,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-奥尔良鸡翅根-奥尔良鸡翅根-i1",
+          "name": "奥尔良腌料",
+          "amount": 4.0,
+          "unit": "包",
+          "originalText": "4包",
+          "originalName": "奥尔良腌料",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-奥尔良鸡翅根-奥尔良鸡翅根-i2",
+          "name": "味椒盐",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "味椒盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-奥尔良鸡翅根-奥尔良鸡翅根-i3",
+          "name": "味精",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-奥尔良鸡翅根-奥尔良鸡翅根-i4",
+          "name": "白胡椒粉",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "白胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-奥尔良鸡翅根-奥尔良鸡翅根-i5",
+          "name": "食粉",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "食粉",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-腌鱼片-腌鱼片",
+      "kind": "marinade",
+      "name": "腌鱼片",
+      "meatName": "鱼片",
+      "sourceLabel": "鱼片（75kg）",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "腌鱼片",
+      "sourceRange": "C4:I5",
+      "standardMeatWeight": 75,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-腌鱼片-腌鱼片-i1",
+          "name": "油",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-腌鱼片-腌鱼片-i2",
+          "name": "胡椒粉",
+          "amount": 200.0,
+          "unit": "g",
+          "originalText": "200克",
+          "originalName": "胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-腌鱼片-腌鱼片-i3",
+          "name": "盐",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-腌鱼片-腌鱼片-i4",
+          "name": "糖",
+          "amount": 200.0,
+          "unit": "g",
+          "originalText": "200克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-腌鱼片-腌鱼片-i5",
+          "name": "鸡精",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-腌鱼片-腌鱼片-i6",
+          "name": "味精",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-腌鱼片-腌鱼片-i7",
+          "name": "生粉",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-蒜香炸鸡中翅-蒜香炸鸡中翅",
+      "kind": "marinade",
+      "name": "蒜香炸鸡中翅",
+      "meatName": "鸡中翅",
+      "sourceLabel": "蒜香炸鸡中翅75公斤",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "蒜香炸鸡中翅",
+      "sourceRange": "C4:I5",
+      "standardMeatWeight": 75,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-蒜香炸鸡中翅-蒜香炸鸡中翅-i1",
+          "name": "食粉",
+          "amount": 80.0,
+          "unit": "g",
+          "originalText": "80克",
+          "originalName": "食粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香炸鸡中翅-蒜香炸鸡中翅-i2",
+          "name": "味精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香炸鸡中翅-蒜香炸鸡中翅-i3",
+          "name": "生粉",
+          "amount": 6000.0,
+          "unit": "g",
+          "originalText": "6000g",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香炸鸡中翅-蒜香炸鸡中翅-i4",
+          "name": "盐",
+          "amount": 200.0,
+          "unit": "g",
+          "originalText": "200克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香炸鸡中翅-蒜香炸鸡中翅-i5",
+          "name": "糖",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香炸鸡中翅-蒜香炸鸡中翅-i6",
+          "name": "鸡精",
+          "amount": 900.0,
+          "unit": "g",
+          "originalText": "900克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香炸鸡中翅-蒜香炸鸡中翅-i7",
+          "name": "水",
+          "amount": 1300.0,
+          "unit": "g",
+          "originalText": "1300克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香炸鸡中翅-蒜香炸鸡中翅-i8",
+          "name": "蒜香粉",
+          "amount": 4.0,
+          "unit": "盒",
+          "originalText": "4盒",
+          "originalName": "蒜香粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香炸鸡中翅-蒜香炸鸡中翅-i9",
+          "name": "蒜蓉",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "蒜蓉",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-蒜香鸡翅根-蒜香鸡翅根",
+      "kind": "marinade",
+      "name": "蒜香鸡翅根",
+      "meatName": "鸡翅根",
+      "sourceLabel": "蒜香鸡翅根100公斤",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "蒜香鸡翅根",
+      "sourceRange": "C4:G5",
+      "standardMeatWeight": 100,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-蒜香鸡翅根-蒜香鸡翅根-i1",
+          "name": "食粉",
+          "amount": 80.0,
+          "unit": "g",
+          "originalText": "80克",
+          "originalName": "食粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香鸡翅根-蒜香鸡翅根-i2",
+          "name": "味精",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香鸡翅根-蒜香鸡翅根-i3",
+          "name": "生粉",
+          "amount": 1500.0,
+          "unit": "g",
+          "originalText": "1500g",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香鸡翅根-蒜香鸡翅根-i4",
+          "name": "盐",
+          "amount": 800.0,
+          "unit": "g",
+          "originalText": "800克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香鸡翅根-蒜香鸡翅根-i5",
+          "name": "糖",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香鸡翅根-蒜香鸡翅根-i6",
+          "name": "蒜香粉",
+          "amount": 2.0,
+          "unit": "盒",
+          "originalText": "2盒",
+          "originalName": "蒜香粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香鸡翅根-蒜香鸡翅根-i7",
+          "name": "蒜蓉",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "蒜蓉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香鸡翅根-蒜香鸡翅根-i8",
+          "name": "胡椒粉",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香鸡翅根-蒜香鸡翅根-i9",
+          "name": "吉士粉",
+          "amount": 750.0,
+          "unit": "g",
+          "originalText": "750克",
+          "originalName": "吉士粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒜香鸡翅根-蒜香鸡翅根-i10",
+          "name": "油",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "油",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-京都骨-京都骨",
+      "kind": "marinade",
+      "name": "京都骨",
+      "meatName": "排骨",
+      "sourceLabel": "排骨75kg",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "京都骨",
+      "sourceRange": "C4:I5",
+      "standardMeatWeight": 75,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-京都骨-京都骨-i1",
+          "name": "食粉",
+          "amount": 800.0,
+          "unit": "g",
+          "originalText": "800克",
+          "originalName": "食粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-京都骨-京都骨-i2",
+          "name": "盐",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-京都骨-京都骨-i3",
+          "name": "糖",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-京都骨-京都骨-i4",
+          "name": "鸡精",
+          "amount": 900.0,
+          "unit": "g",
+          "originalText": "900克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-京都骨-京都骨-i5",
+          "name": "味精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-京都骨-京都骨-i6",
+          "name": "生粉",
+          "amount": 3000.0,
+          "unit": "g",
+          "originalText": "3000克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-京都骨-京都骨-i7",
+          "name": "水",
+          "amount": 13000.0,
+          "unit": "g",
+          "originalText": "13000克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-京都骨-京都骨-i8",
+          "name": "吉士粉",
+          "amount": 400.0,
+          "unit": "g",
+          "originalText": "400克",
+          "originalName": "吉士粉",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-排骨腊味饭-排骨腊味饭",
+      "kind": "marinade",
+      "name": "排骨腊味饭",
+      "meatName": "排骨",
+      "sourceLabel": "排骨60kg",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "排骨腊味饭",
+      "sourceRange": "C4:I5",
+      "standardMeatWeight": 60,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-排骨腊味饭-排骨腊味饭-i1",
+          "name": "盐",
+          "amount": 50.0,
+          "unit": "g",
+          "originalText": "50克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-排骨腊味饭-排骨腊味饭-i2",
+          "name": "糖",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-排骨腊味饭-排骨腊味饭-i3",
+          "name": "鸡精",
+          "amount": 700.0,
+          "unit": "g",
+          "originalText": "700克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-排骨腊味饭-排骨腊味饭-i4",
+          "name": "海天老抽",
+          "amount": 1100.0,
+          "unit": "g",
+          "originalText": "1100克",
+          "originalName": "海天老抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-排骨腊味饭-排骨腊味饭-i5",
+          "name": "生抽",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "生抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-排骨腊味饭-排骨腊味饭-i6",
+          "name": "蚝油",
+          "amount": 200.0,
+          "unit": "g",
+          "originalText": "200克",
+          "originalName": "蚝油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-排骨腊味饭-排骨腊味饭-i7",
+          "name": "麻油",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "麻油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-排骨腊味饭-排骨腊味饭-i8",
+          "name": "冬菇",
+          "amount": 30.0,
+          "unit": "斤",
+          "originalText": "30斤",
+          "originalName": "冬菇",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [
+        "主料「腊肠片 24斤」不计入腌制料统计。"
+      ],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-蜜汁排骨-蜜汁排骨",
+      "kind": "marinade",
+      "name": "蜜汁排骨",
+      "meatName": "排骨",
+      "sourceLabel": "排骨100kg",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "蜜汁排骨",
+      "sourceRange": "C4:G5",
+      "standardMeatWeight": 100,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-蜜汁排骨-蜜汁排骨-i1",
+          "name": "盐",
+          "amount": 375.0,
+          "unit": "g",
+          "originalText": "375克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蜜汁排骨-蜜汁排骨-i2",
+          "name": "胡椒粉",
+          "amount": 250.0,
+          "unit": "g",
+          "originalText": "250克",
+          "originalName": "胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蜜汁排骨-蜜汁排骨-i3",
+          "name": "蜜汁腌料",
+          "amount": 5000.0,
+          "unit": "g",
+          "originalText": "5000克",
+          "originalName": "蜜汁腌料",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蜜汁排骨-蜜汁排骨-i4",
+          "name": "水",
+          "amount": 3000.0,
+          "unit": "g",
+          "originalText": "3000克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蜜汁排骨-蜜汁排骨-i5",
+          "name": "生粉",
+          "amount": 2500.0,
+          "unit": "g",
+          "originalText": "2500克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-冬菇滑鸡饭-冬菇滑鸡饭",
+      "kind": "marinade",
+      "name": "冬菇滑鸡饭",
+      "meatName": "鸡肉、腊肠",
+      "sourceLabel": "冬菇滑鸡饭(150斤)",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "冬菇滑鸡饭",
+      "sourceRange": "B4:K5",
+      "standardMeatWeight": 75,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-冬菇滑鸡饭-冬菇滑鸡饭-i1",
+          "name": "麻油",
+          "amount": 20.0,
+          "unit": "g",
+          "originalText": "20克",
+          "originalName": "麻油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇滑鸡饭-冬菇滑鸡饭-i2",
+          "name": "胡椒粉",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇滑鸡饭-冬菇滑鸡饭-i3",
+          "name": "盐",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇滑鸡饭-冬菇滑鸡饭-i4",
+          "name": "糖",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇滑鸡饭-冬菇滑鸡饭-i5",
+          "name": "鸡精",
+          "amount": 1200.0,
+          "unit": "g",
+          "originalText": "1200克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇滑鸡饭-冬菇滑鸡饭-i6",
+          "name": "味精",
+          "amount": 1200.0,
+          "unit": "g",
+          "originalText": "1200克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇滑鸡饭-冬菇滑鸡饭-i7",
+          "name": "老抽",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "老抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇滑鸡饭-冬菇滑鸡饭-i8",
+          "name": "生抽",
+          "amount": 1200.0,
+          "unit": "g",
+          "originalText": "1200克",
+          "originalName": "生抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇滑鸡饭-冬菇滑鸡饭-i9",
+          "name": "蚝油",
+          "amount": 3000.0,
+          "unit": "g",
+          "originalText": "3000克",
+          "originalName": "蚝油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-冬菇滑鸡饭-冬菇滑鸡饭-i10",
+          "name": "冬菇",
+          "amount": 9000.0,
+          "unit": "g",
+          "originalText": "9000克",
+          "originalName": "冬菇",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [
+        "主料「毛毛肉 50000克」不计入腌制料统计。",
+        "主料「腊肠 25000克」不计入腌制料统计。"
+      ],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-泰式蒸排骨-泰式蒸排骨",
+      "kind": "marinade",
+      "name": "泰式蒸排骨",
+      "meatName": "排骨",
+      "sourceLabel": "排骨（70公斤）",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "泰式蒸排骨",
+      "sourceRange": "B4:I5",
+      "standardMeatWeight": 70,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-泰式蒸排骨-泰式蒸排骨-i1",
+          "name": "食粉",
+          "amount": 450.0,
+          "unit": "g",
+          "originalText": "450克",
+          "originalName": "食粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-泰式蒸排骨-泰式蒸排骨-i2",
+          "name": "盐",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-泰式蒸排骨-泰式蒸排骨-i3",
+          "name": "糖",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-泰式蒸排骨-泰式蒸排骨-i4",
+          "name": "鸡精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-泰式蒸排骨-泰式蒸排骨-i5",
+          "name": "味精",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-泰式蒸排骨-泰式蒸排骨-i6",
+          "name": "生粉",
+          "amount": 1500.0,
+          "unit": "g",
+          "originalText": "1500克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-泰式蒸排骨-泰式蒸排骨-i7",
+          "name": "水",
+          "amount": 19000.0,
+          "unit": "g",
+          "originalText": "19000克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-泰式蒸排骨-泰式蒸排骨-i8",
+          "name": "豆豉",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "豆豉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-泰式蒸排骨-泰式蒸排骨-i9",
+          "name": "老抽",
+          "amount": 800.0,
+          "unit": "g",
+          "originalText": "800克",
+          "originalName": "老抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-泰式蒸排骨-泰式蒸排骨-i10",
+          "name": "蚝油",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "蚝油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-泰式蒸排骨-泰式蒸排骨-i11",
+          "name": "泰式甜椒酱",
+          "amount": 800.0,
+          "unit": "g",
+          "originalText": "800克",
+          "originalName": "泰式甜椒酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-泰式蒸排骨-泰式蒸排骨-i12",
+          "name": "姜",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "姜",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-泰式蒸排骨-泰式蒸排骨-i13",
+          "name": "蒜蓉",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "蒜蓉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-泰式蒸排骨-泰式蒸排骨-i14",
+          "name": "味极鲜",
+          "amount": 1500.0,
+          "unit": "g",
+          "originalText": "1500克",
+          "originalName": "味极鲜",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-泰式蒸排骨-泰式蒸排骨-i15",
+          "name": "酒",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "酒",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-泰式蒸排骨-泰式蒸排骨-i16",
+          "name": "散装胡椒粉",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "散装胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-蒸肉饼-肉饼",
+      "kind": "marinade",
+      "name": "蒸肉饼",
+      "meatName": "猪肉",
+      "sourceLabel": "蒸肉饼",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "肉饼",
+      "sourceRange": "C4:I5",
+      "standardMeatWeight": 100,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-蒸肉饼-肉饼-i1",
+          "name": "胡椒粉",
+          "amount": 50.0,
+          "unit": "g",
+          "originalText": "50克",
+          "originalName": "胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒸肉饼-肉饼-i2",
+          "name": "鸡精",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒸肉饼-肉饼-i3",
+          "name": "麻油",
+          "amount": 150.0,
+          "unit": "g",
+          "originalText": "150克",
+          "originalName": "麻油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒸肉饼-肉饼-i4",
+          "name": "老抽",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "老抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒸肉饼-肉饼-i5",
+          "name": "生粉",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒸肉饼-肉饼-i6",
+          "name": "白糖",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒸肉饼-肉饼-i7",
+          "name": "大骨浓汤",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "大骨浓汤",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蒸肉饼-肉饼-i8",
+          "name": "玉米",
+          "amount": 35.0,
+          "unit": "斤",
+          "originalText": "35斤",
+          "originalName": "玉米",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "needs-review",
+      "issues": [
+        "源表没有明确的基准肉量，配方内「肉胶100斤+肉碎100斤」推算为100kg；已标记待确认。"
+      ],
+      "notes": [
+        "主料「肉胶 100斤」不计入腌制料统计。",
+        "主料「肉碎 100斤」不计入腌制料统计。"
+      ],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-鲜肉片-鲜肉丝右侧",
+      "kind": "marinade",
+      "name": "鲜肉片（鲜肉丝页右侧）",
+      "meatName": "猪肉片",
+      "sourceLabel": "肉片（75公斤）",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "鲜肉丝",
+      "sourceRange": "L4:S5",
+      "standardMeatWeight": 75,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-鲜肉片-鲜肉丝右侧-i1",
+          "name": "油",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鲜肉片-鲜肉丝右侧-i2",
+          "name": "食粉",
+          "amount": 400.0,
+          "unit": "g",
+          "originalText": "400克",
+          "originalName": "食粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鲜肉片-鲜肉丝右侧-i3",
+          "name": "盐",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鲜肉片-鲜肉丝右侧-i4",
+          "name": "糖",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鲜肉片-鲜肉丝右侧-i5",
+          "name": "鸡精",
+          "amount": 900.0,
+          "unit": "g",
+          "originalText": "900克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鲜肉片-鲜肉丝右侧-i6",
+          "name": "味精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鲜肉片-鲜肉丝右侧-i7",
+          "name": "生粉",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-鲜肉片-鲜肉丝右侧-i8",
+          "name": "水",
+          "amount": 9000.0,
+          "unit": "g",
+          "originalText": "9000克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "needs-review",
+      "issues": [],
+      "notes": [
+        "该配方位于「鲜肉丝」工作表右侧，源表标题仍为肉片，疑似历史版本，未与左侧配方合并。"
+      ],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-蜜汁炸排骨-蜜汁排骨2",
+      "kind": "marinade",
+      "name": "蜜汁炸排骨",
+      "meatName": "排骨",
+      "sourceLabel": "蜜汁炸排骨",
+      "sourceFile": "肉类腌制操作规范(3).xlsx",
+      "sourceSheet": "蜜汁排骨2",
+      "sourceRange": "A2:D8",
+      "standardMeatWeight": 75,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-蜜汁炸排骨-蜜汁排骨2-i1",
+          "name": "蜜汁腌料",
+          "amount": 5250.0,
+          "unit": "g",
+          "originalText": "5250克",
+          "originalName": "蜜汁腌料",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蜜汁炸排骨-蜜汁排骨2-i2",
+          "name": "胡椒粉",
+          "amount": 1125.0,
+          "unit": "g",
+          "originalText": "1125克",
+          "originalName": "胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蜜汁炸排骨-蜜汁排骨2-i3",
+          "name": "水",
+          "amount": 3000.0,
+          "unit": "g",
+          "originalText": "3000克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蜜汁炸排骨-蜜汁排骨2-i4",
+          "name": "盐",
+          "amount": 375.0,
+          "unit": "g",
+          "originalText": "375克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-蜜汁炸排骨-蜜汁排骨2-i5",
+          "name": "生粉",
+          "amount": 5250.0,
+          "unit": "g",
+          "originalText": "5250克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "needs-review",
+      "issues": [],
+      "notes": [
+        "源表为纵向小表，标题「蜜汁炸排骨」，标准肉量来自第7行排骨 75000克。"
+      ],
+      "legacy": false,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-legacy-牛肉",
+      "kind": "marinade",
+      "name": "牛肉",
+      "meatName": "牛肉",
+      "sourceLabel": "Sheet4 第1行",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet4",
+      "sourceRange": "C1:H2",
+      "standardMeatWeight": 100,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-legacy-牛肉-i1",
+          "name": "食粉",
+          "amount": 800.0,
+          "unit": "g",
+          "originalText": "800克",
+          "originalName": "食粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-牛肉-i2",
+          "name": "特丽素",
+          "amount": 400.0,
+          "unit": "g",
+          "originalText": "400克",
+          "originalName": "特丽素",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-牛肉-i3",
+          "name": "盐",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-牛肉-i4",
+          "name": "糖",
+          "amount": 400.0,
+          "unit": "g",
+          "originalText": "400克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-牛肉-i5",
+          "name": "鸡精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-牛肉-i6",
+          "name": "味精",
+          "amount": 400.0,
+          "unit": "g",
+          "originalText": "400克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-牛肉-i7",
+          "name": "生粉",
+          "amount": 3000.0,
+          "unit": "g",
+          "originalText": "3000克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-牛肉-i8",
+          "name": "水",
+          "amount": 30000.0,
+          "unit": "g",
+          "originalText": "30000克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [
+        "该配方来自《菜品酱汁.xlsx》Sheet4 的旧版肉料表，与《肉类腌制操作规范(3).xlsx》可能存在同名不同配方，系统未合并。"
+      ],
+      "legacy": true,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-legacy-肉片",
+      "kind": "marinade",
+      "name": "肉片",
+      "meatName": "猪肉片",
+      "sourceLabel": "Sheet4 第3行",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet4",
+      "sourceRange": "C3:H4",
+      "standardMeatWeight": 100,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-legacy-肉片-i1",
+          "name": "食粉",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "食粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-肉片-i2",
+          "name": "特丽素",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "特丽素",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-肉片-i3",
+          "name": "盐",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-肉片-i4",
+          "name": "糖",
+          "amount": 400.0,
+          "unit": "g",
+          "originalText": "400克",
+          "originalName": "糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-肉片-i5",
+          "name": "鸡精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-肉片-i6",
+          "name": "味精",
+          "amount": 400.0,
+          "unit": "g",
+          "originalText": "400克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-肉片-i7",
+          "name": "生粉",
+          "amount": 3000.0,
+          "unit": "g",
+          "originalText": "3000克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-肉片-i8",
+          "name": "水",
+          "amount": 30000.0,
+          "unit": "g",
+          "originalText": "30000克",
+          "originalName": "水",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [
+        "该配方来自《菜品酱汁.xlsx》Sheet4 的旧版肉料表，与《肉类腌制操作规范(3).xlsx》可能存在同名不同配方，系统未合并。"
+      ],
+      "legacy": true,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-legacy-鸡腿",
+      "kind": "marinade",
+      "name": "鸡腿",
+      "meatName": "鸡腿",
+      "sourceLabel": "Sheet4 第5行",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet4",
+      "sourceRange": "C5:G5",
+      "standardMeatWeight": 100,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-legacy-鸡腿-i1",
+          "name": "盐",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-鸡腿-i2",
+          "name": "白糖",
+          "amount": 400.0,
+          "unit": "g",
+          "originalText": "400克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-鸡腿-i3",
+          "name": "鸡精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-鸡腿-i4",
+          "name": "料酒",
+          "amount": 800.0,
+          "unit": "g",
+          "originalText": "800克",
+          "originalName": "料酒",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-鸡腿-i5",
+          "name": "味精",
+          "amount": 400.0,
+          "unit": "g",
+          "originalText": "400克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [
+        "该配方来自《菜品酱汁.xlsx》Sheet4 的旧版肉料表，与《肉类腌制操作规范(3).xlsx》可能存在同名不同配方，系统未合并。"
+      ],
+      "legacy": true,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-legacy-鸭肉-鸭翅根",
+      "kind": "marinade",
+      "name": "鸭肉、鸭翅根",
+      "meatName": "鸭肉、鸭翅根",
+      "sourceLabel": "Sheet4 第6行",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet4",
+      "sourceRange": "C6:G6",
+      "standardMeatWeight": 100,
+      "meatWeightUnit": "kg",
+      "ingredients": [],
+      "status": "blocked",
+      "issues": [
+        "源表写「同上」，本配方未复制上一行用量，已锁定待人工确认（参考：鸡腿）。"
+      ],
+      "notes": [
+        "该配方来自《菜品酱汁.xlsx》Sheet4 的旧版肉料表，与《肉类腌制操作规范(3).xlsx》可能存在同名不同配方，系统未合并。"
+      ],
+      "legacy": true,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-legacy-鸡肉-鸡翅-中翅",
+      "kind": "marinade",
+      "name": "鸡肉、鸡翅、中翅",
+      "meatName": "鸡肉、鸡翅、中翅",
+      "sourceLabel": "Sheet4 第7行",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet4",
+      "sourceRange": "C7:G7",
+      "standardMeatWeight": 100,
+      "meatWeightUnit": "kg",
+      "ingredients": [],
+      "status": "blocked",
+      "issues": [
+        "源表写「同上」，本配方未复制上一行用量，已锁定待人工确认（参考：鸡腿）。"
+      ],
+      "notes": [
+        "该配方来自《菜品酱汁.xlsx》Sheet4 的旧版肉料表，与《肉类腌制操作规范(3).xlsx》可能存在同名不同配方，系统未合并。"
+      ],
+      "legacy": true,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-legacy-盐焗鸭翅根",
+      "kind": "marinade",
+      "name": "盐焗鸭翅根",
+      "meatName": "鸭翅根",
+      "sourceLabel": "Sheet4 第8行",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet4",
+      "sourceRange": "C8:H9",
+      "standardMeatWeight": 100,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-legacy-盐焗鸭翅根-i1",
+          "name": "盐",
+          "amount": 200.0,
+          "unit": "g",
+          "originalText": "200克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-盐焗鸭翅根-i2",
+          "name": "白糖",
+          "amount": 400.0,
+          "unit": "g",
+          "originalText": "400克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-盐焗鸭翅根-i3",
+          "name": "味精",
+          "amount": 400.0,
+          "unit": "g",
+          "originalText": "400克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-盐焗鸭翅根-i4",
+          "name": "盐焗粉",
+          "amount": 8.0,
+          "unit": "斤",
+          "originalText": "8斤",
+          "originalName": "盐焗粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-盐焗鸭翅根-i5",
+          "name": "盐焗调料",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "盐焗调料",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-盐焗鸭翅根-i6",
+          "name": "生油",
+          "amount": 3000.0,
+          "unit": "g",
+          "originalText": "3000克",
+          "originalName": "生油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-盐焗鸭翅根-i7",
+          "name": "姜蓉",
+          "amount": null,
+          "unit": "适量",
+          "originalText": "姜蓉适量",
+          "originalName": "姜蓉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-盐焗鸭翅根-i8",
+          "name": "鸡精",
+          "amount": 400.0,
+          "unit": "g",
+          "originalText": "400克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "needs-review",
+      "issues": [
+        "「姜蓉适量」：数量为定性描述，待确认",
+        "「姜蓉适量」为定性描述，已保留为待确认，不编造克数。"
+      ],
+      "notes": [
+        "该配方来自《菜品酱汁.xlsx》Sheet4 的旧版肉料表，与《肉类腌制操作规范(3).xlsx》可能存在同名不同配方，系统未合并。"
+      ],
+      "legacy": true,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-legacy-盐焗鸡翅根",
+      "kind": "marinade",
+      "name": "盐焗鸡翅根",
+      "meatName": "鸡翅根",
+      "sourceLabel": "Sheet4 第10行",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet4",
+      "sourceRange": "C10:G10",
+      "standardMeatWeight": 100,
+      "meatWeightUnit": "kg",
+      "ingredients": [],
+      "status": "blocked",
+      "issues": [
+        "源表写「同上」，本配方未复制上一行用量，已锁定待人工确认（参考：盐焗鸭翅根）。"
+      ],
+      "notes": [
+        "该配方来自《菜品酱汁.xlsx》Sheet4 的旧版肉料表，与《肉类腌制操作规范(3).xlsx》可能存在同名不同配方，系统未合并。"
+      ],
+      "legacy": true,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-legacy-黑椒鸡扒-400斤版",
+      "kind": "marinade",
+      "name": "黑椒鸡扒（400斤版）",
+      "meatName": "鸡扒",
+      "sourceLabel": "Sheet4 第11行",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet4",
+      "sourceRange": "C11:H12",
+      "standardMeatWeight": 200,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-legacy-黑椒鸡扒-400斤版-i1",
+          "name": "盐",
+          "amount": 200.0,
+          "unit": "g",
+          "originalText": "200克",
+          "originalName": "盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-黑椒鸡扒-400斤版-i2",
+          "name": "味精",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-黑椒鸡扒-400斤版-i3",
+          "name": "鸡精",
+          "amount": 800.0,
+          "unit": "g",
+          "originalText": "800克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-黑椒鸡扒-400斤版-i4",
+          "name": "生抽",
+          "amount": 2000.0,
+          "unit": "g",
+          "originalText": "2000克",
+          "originalName": "生抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-黑椒鸡扒-400斤版-i5",
+          "name": "柱侯酱",
+          "amount": 200.0,
+          "unit": "g",
+          "originalText": "200克",
+          "originalName": "柱侯酱",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-黑椒鸡扒-400斤版-i6",
+          "name": "蚝油",
+          "amount": 200.0,
+          "unit": "g",
+          "originalText": "200克",
+          "originalName": "蚝油",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-黑椒鸡扒-400斤版-i7",
+          "name": "黑椒粉",
+          "amount": 200.0,
+          "unit": "g",
+          "originalText": "200克",
+          "originalName": "黑椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-黑椒鸡扒-400斤版-i8",
+          "name": "白糖",
+          "amount": 800.0,
+          "unit": "g",
+          "originalText": "800克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-黑椒鸡扒-400斤版-i9",
+          "name": "特丽素",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "特丽素",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-黑椒鸡扒-400斤版-i10",
+          "name": "生粉",
+          "amount": 6000.0,
+          "unit": "g",
+          "originalText": "6000克",
+          "originalName": "生粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-黑椒鸡扒-400斤版-i11",
+          "name": "白胡椒粉",
+          "amount": 100.0,
+          "unit": "g",
+          "originalText": "100克",
+          "originalName": "白胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-黑椒鸡扒-400斤版-i12",
+          "name": "蒜蓉洋葱水",
+          "amount": 10.0,
+          "unit": "kg",
+          "originalText": "10千克",
+          "originalName": "蒜蓉洋葱水",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [
+        "该配方来自《菜品酱汁.xlsx》Sheet4 的旧版肉料表，与《肉类腌制操作规范(3).xlsx》可能存在同名不同配方，系统未合并。"
+      ],
+      "legacy": true,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    },
+    {
+      "id": "marinade-legacy-奥尔良鸡扒-400斤版",
+      "kind": "marinade",
+      "name": "奥尔良鸡扒（400斤版）",
+      "meatName": "鸡扒",
+      "sourceLabel": "Sheet4 第13行",
+      "sourceFile": "菜品酱汁.xlsx",
+      "sourceSheet": "Sheet4",
+      "sourceRange": "C13:G14",
+      "standardMeatWeight": 200,
+      "meatWeightUnit": "kg",
+      "ingredients": [
+        {
+          "id": "marinade-legacy-奥尔良鸡扒-400斤版-i1",
+          "name": "奥尔良粉",
+          "amount": 10.0,
+          "unit": "包",
+          "originalText": "10包",
+          "originalName": "奥尔良粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-奥尔良鸡扒-400斤版-i2",
+          "name": "生抽",
+          "amount": 1000.0,
+          "unit": "g",
+          "originalText": "1000克",
+          "originalName": "生抽",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-奥尔良鸡扒-400斤版-i3",
+          "name": "味精",
+          "amount": 250.0,
+          "unit": "g",
+          "originalText": "250克",
+          "originalName": "味精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-奥尔良鸡扒-400斤版-i4",
+          "name": "白胡椒粉",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "白胡椒粉",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-奥尔良鸡扒-400斤版-i5",
+          "name": "椒盐",
+          "amount": 750.0,
+          "unit": "g",
+          "originalText": "750克",
+          "originalName": "椒盐",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-奥尔良鸡扒-400斤版-i6",
+          "name": "白糖",
+          "amount": 200.0,
+          "unit": "g",
+          "originalText": "200克",
+          "originalName": "白糖",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-奥尔良鸡扒-400斤版-i7",
+          "name": "鸡精",
+          "amount": 300.0,
+          "unit": "g",
+          "originalText": "300克",
+          "originalName": "鸡精",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-奥尔良鸡扒-400斤版-i8",
+          "name": "鸡汁",
+          "amount": 500.0,
+          "unit": "g",
+          "originalText": "500克",
+          "originalName": "鸡汁",
+          "packageSizeGrams": null,
+          "note": ""
+        },
+        {
+          "id": "marinade-legacy-奥尔良鸡扒-400斤版-i9",
+          "name": "特丽素",
+          "amount": 600.0,
+          "unit": "g",
+          "originalText": "600克",
+          "originalName": "特丽素",
+          "packageSizeGrams": null,
+          "note": ""
+        }
+      ],
+      "status": "ready",
+      "issues": [],
+      "notes": [
+        "该配方来自《菜品酱汁.xlsx》Sheet4 的旧版肉料表，与《肉类腌制操作规范(3).xlsx》可能存在同名不同配方，系统未合并。"
+      ],
+      "legacy": true,
+      "version": 1,
+      "updatedAt": "2026-12-01T10:40:00+08:00"
+    }
+  ],
+  "excluded": [
+    {
+      "sheet": "蜜汁炸排骨",
+      "reason": "工作表只有一张图片，没有可读取的配方文本；同名有效配方在「蜜汁排骨2」中，未重复创建。"
+    },
+    {
+      "sheet": "黑椒汁",
+      "reason": "内容为黑椒意粉汁（酱汁）而非肉类腌制，未混入腌制配方。"
+    },
+    {
+      "sheet": "Sheet2",
+      "reason": "空白工作表。"
+    }
+  ],
+  "review": {
+    "sauceCount": 22,
+    "marinadeCount": 36,
+    "ready": 48,
+    "needsReview": 4,
+    "blocked": 6
+  }
+}
