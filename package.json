@@ -4,6 +4,9 @@
   "version": "1.0.0",
   "type": "module",
   "description": "中央厨房复合酱料及肉类腌制物料消耗统计系统",
+  "engines": {
+    "node": ">=20.11"
+  },
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "tsc -b && vite build",

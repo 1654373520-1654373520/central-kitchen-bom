@@ -79,6 +79,7 @@ function sourceFiles() {
       } else if (entry.isFile()) {
         if (excludedFiles.has(entry.name)) continue;
         if (entry.name.endsWith('.log')) continue;
+        if (entry.name.endsWith('.tsbuildinfo')) continue;
         files.push(rel);
       }
     }
