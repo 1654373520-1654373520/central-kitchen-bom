@@ -384,7 +384,8 @@ function RecipeEditorModal({
     }
 
     if (next.status === 'ready' && next.ingredients.some((ingredient) => ingredient.amount === null)) {
-      notify('warning', '仍有原料数量待确认，建议保持「待核对」状态；已保存但会保留提示。');
+      notify('error', '仍有原料数量待确认，不能直接设为「可用」。请补充数量，或保持「待核对 / 锁定」。');
+      return;
     }
     onSave(next);
   };

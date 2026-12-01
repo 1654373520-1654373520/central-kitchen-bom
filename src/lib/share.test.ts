@@ -25,6 +25,7 @@ describe('share snapshots', () => {
     expect(payload.kind).toBe('snapshot');
     expect(payload.records).toHaveLength(1);
     expect('recipeSnapshot' in payload.records[0]).toBe(false);
+    expect(payload.records[0].standardWeight).toBe(100);
     expect(payload.checksum).toBe(shareChecksum(payload.date, payload.records));
     const encoded = encodeSharePayload(payload);
     const decoded = decodeSharePayload(encoded);

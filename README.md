@@ -8,8 +8,11 @@
 
 ## 在线地址
 
-- **系统地址**：部署完成后填入 `https://<你的GitHub用户名>.github.io/central-kitchen-bom/`
+- **系统地址（已部署，可直接打开）**：<https://1654373520-1654373520.github.io/central-kitchen-bom/>
+- **源码仓库**：<https://github.com/1654373520-1654373520/central-kitchen-bom>
 - **配方核对清单**：部署后位于 `/recipe-review.xlsx`，也可在系统「配方管理」页下载。
+
+> 线上版本已通过 Chrome 无头浏览器实测：加载 22 个酱料、录入、统计、生成分享链接、在新浏览器上下文打开、下载 Excel，均通过。
 
 ## 已实现功能
 
@@ -229,6 +232,7 @@ npm test
 │   ├── extract_recipes.py      # 从源 Excel 重新提取 BOM
 │   ├── e2e.mjs                 # 主流程端到端测试
 │   ├── e2e-admin.mjs           # 配方管理端到端测试
+│   ├── e2e-live.mjs            # 线上 GitHub Pages 实测
 │   └── deploy-github.mjs       # GitHub API 部署脚本
 ├── screenshots/                # 测试截图
 ├── docs/
@@ -242,7 +246,7 @@ npm test
 ## 测试
 
 ```bash
-# 单元测试（19 个）
+# 单元测试（20 个）
 npm test
 
 # 构建
@@ -255,10 +259,11 @@ node scripts/e2e-admin.mjs
 
 实际测试结果见 [docs/测试结果.md](docs/测试结果.md)。关键结果：
 
-- 19 个单元测试全部通过。
+- 20 个单元测试全部通过。
 - 主流程 E2E：酱料 + 腌制录入、刷新持久化、700g 盐合并、分享链接跨浏览器上下文、Excel 四张必需工作表、修改/删除同步、修改配方不影响历史、URL 超长 JSON 回退、JSON 导入、平板 800px 导航，全部通过。
 - 配方管理 E2E：新增酱料、设置批次产量、编辑升版、删除、数据页导出控件，全部通过。
 - GitHub Pages 子路径 `/central-kitchen-bom/` 加载与分享链接测试通过。
+- **线上 GitHub Pages 实测**：添加记录 → 统计 300g 盐 → 生成 2,048 字符分享链接 → 在全新浏览器上下文打开 → 下载 Excel 5 个工作表，全部通过，浏览器 console error 为 0。
 
 ## 部署到 GitHub Pages
 

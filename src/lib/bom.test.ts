@@ -108,6 +108,11 @@ describe('BOM calculations', () => {
     expect(explicit.computed.find((line) => line.name === '盐')?.quantity).toBe(600);
   });
 
+  it('refuses to create an entry for a locked recipe', () => {
+    const recipe = sauce({ status: 'blocked' });
+    expect(() => createEntry(recipe, 50, '2026-12-01')).toThrow(/锁定/);
+  });
+
   it('updates aggregated totals when a record is edited or deleted', () => {
     const recipe = sauce();
     const first = createEntry(recipe, 50, '2026-12-01');

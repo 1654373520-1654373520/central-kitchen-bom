@@ -76,9 +76,11 @@ export function EntryPage({
 
   const handleDelete = () => {
     if (!deletingEntry) return;
+    const name = deletingEntry.recipeName;
     onDeleteEntry(deletingEntry);
     if (detailEntry?.id === deletingEntry.id) setDetailEntry(null);
     setDeletingEntry(null);
+    notify('success', `已删除记录：${name}`);
   };
 
   return (

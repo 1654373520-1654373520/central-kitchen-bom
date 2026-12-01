@@ -1,5 +1,9 @@
 .deploy-token
 node_modules
 dist
+test-output
+.tmp-deploy
 *.log
 .DS_Store
+.env
+.env.*
